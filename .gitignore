@@ -1,0 +1,15 @@
+# Work in progress, to be published after the submission deadline
+simulations/
+algorithm/
+report/
+
+# LTspice generated files
+*.raw
+*.log
+*.bak
+*.net
+*.op.raw
+
+# OS files
+.DS_Store
+Thumbs.db
